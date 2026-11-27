@@ -1,0 +1,102 @@
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 650px;
+
+  background-image: url('../../../assets/Images/home-banner.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  position: absolute;
+  top: 25%;
+  left: 8%;
+  width: 45%;
+}
+
+/* Anniversary Logo */
+
+.logo-group {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.anniversary img {
+  width: 150px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* Heading */
+
+.hero-text h1 {
+  color: #20544e;
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 1;
+  margin: 0;
+}
+
+.hero-text h1 span {
+  display: block;
+  font-size: 85px;
+}
+
+.hero-text p {
+  color: #333;
+  font-size: 21px;
+  margin-top: 20px;
+}
+
+/* Consultation button */
+
+.consultation-btn {
+  position: absolute;
+  left: 21%;
+  bottom: 8%;
+
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: none;
+
+  background: #43ad50;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 550px;
+    background-position: 60% center;
+  }
+
+  .hero-content {
+    top: 22%;
+    left: 5%;
+    width: 55%;
+  }
+
+  .anniversary img {
+    width: 90px;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+  }
+
+  .hero-text h1 span {
+    font-size: 42px;
+  }
+
+  .hero-text p {
+    font-size: 13px;
+  }
+}

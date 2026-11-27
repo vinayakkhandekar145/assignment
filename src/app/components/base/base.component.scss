@@ -1,0 +1,150 @@
+
+.homeopathy-banner {
+  position: relative;
+  width: 100%;
+  min-height: 410px;
+
+  background-image: url('../../../assets/Images/Clinic.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  .banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(40, 78, 61, 0.35);
+  }
+
+  .banner-content {
+    position: relative;
+    z-index: 2;
+
+    width: 650px;
+    min-height: 220px;
+
+    background: rgba(25, 79, 70, 0.91);
+    border-radius: 8px;
+
+    padding: 42px 27px 55px;
+
+    color: #fff;
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 13px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 2;
+      margin: 0;
+      color: #f0f5f1;
+    }
+  }
+
+  .book-circle {
+    position: absolute;
+    right: -28px;
+    bottom: -25px;
+
+    width: 78px;
+    height: 78px;
+
+    background: #fff;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .circle-text {
+      position: absolute;
+      inset: 5px;
+
+      border-radius: 50%;
+      font-size: 8px;
+      font-weight: 700;
+      color: #164c43;
+
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+
+      padding-top: 3px;
+
+      transform: rotate(-35deg);
+    }
+
+    .arrow-button {
+      width: 42px;
+      height: 42px;
+
+      background: #42ae51;
+      border: none;
+      border-radius: 50%;
+
+      color: #fff;
+      font-size: 25px;
+
+      cursor: pointer;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      z-index: 2;
+    }
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .homeopathy-banner {
+    min-height: 380px;
+    padding: 40px 25px;
+
+    .banner-content {
+      width: min(455px, 100%);
+      padding: 35px 25px 50px;
+    }
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .homeopathy-banner {
+    min-height: 400px;
+    padding: 35px 20px;
+
+    background-position: center;
+
+    .banner-content {
+      width: 100%;
+      min-height: auto;
+      padding: 30px 20px 45px;
+
+      h2 {
+        font-size: 17px;
+      }
+
+      p {
+        font-size: 12px;
+        line-height: 1.9;
+      }
+    }
+
+    .book-circle {
+      width: 68px;
+      height: 68px;
+      right: -12px;
+      bottom: -25px;
+    }
+  }
+}

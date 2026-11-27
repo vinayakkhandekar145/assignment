@@ -1,0 +1,452 @@
+
+.homeopathy-section {
+  width: 100%;
+  min-height: 720px;
+  background-image: url('https://homoeodynamics.com/assets/images/flos-23.webp');
+  background-size: cover;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+}
+
+.content-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.content {
+  width: 44%;
+  color: #06445a;
+}
+
+.subtitle {
+  display: block;
+  color: #00bd70;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 0 0 12px;
+  color: #06445a;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px;
+}
+
+.benefits-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.check {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #d9eff9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #175b55;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.benefits-list li span:last-child {
+  padding-top: 7px;
+}
+
+.disclaimer {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #06445a;
+  margin: 25px 0 0;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .homeopathy-section {
+    min-height: 600px;
+    background-position: 35% center;
+  }
+
+  .content-wrapper {
+    padding: 45px 25px;
+  }
+
+  .content {
+    width: 55%;
+  }
+
+  h2 {
+    font-size: 29px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .homeopathy-section {
+    min-height: auto;
+    background-image: none;
+    background-color: #e5f2f8;
+  }
+
+  .content-wrapper {
+    padding: 45px 20px;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .subtitle {
+    font-size: 17px;
+  }
+
+  h2 {
+    font-size: 27px;
+  }
+
+  .benefits-list li {
+    font-size: 13px;
+    gap: 10px;
+  }
+
+  .check {
+    width: 32px;
+    height: 32px;
+    font-size: 15px;
+  }
+
+  .disclaimer {
+    font-size: 13px;
+  }
+}
+
+.approach-section {
+  width: 100%;
+  background: #20524e;
+  padding: 42px 20px;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.approach-container {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.approach-content {
+  width: 100%;
+}
+
+.section-label {
+  display: inline-block;
+  color: #00ce82;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.approach-content h2 {
+  font-size: 35px;
+  font-weight: 400;
+  line-height: 1.35;
+  margin: 0 0 16px;
+}
+
+.approach-content p {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.approach-image {
+  width: 100%;
+  max-width: 375px;
+  height: 565px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.approach-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Statistics */
+
+.stats-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-top: 32px;
+}
+
+.stat-item h3 {
+  font-size: 22px;
+  margin: 0 0 2px;
+  font-weight: 700;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 9px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 11px;
+}
+
+.progress-bar span {
+  height: 100%;
+  display: block;
+  background: #10c77e;
+}
+
+.stat-label {
+  font-size: 14px;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+  .approach-container {
+    grid-template-columns: 1fr 0.8fr;
+    gap: 30px;
+  }
+
+  .approach-content h2 {
+    font-size: 29px;
+  }
+
+  .approach-image {
+    height: 430px;
+  }
+
+  .stats-container {
+    gap: 25px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .approach-section {
+    padding: 45px 20px;
+  }
+
+  .approach-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .approach-content h2 {
+    font-size: 28px;
+  }
+
+  .approach-content p {
+    font-size: 14px;
+  }
+
+  .approach-image {
+    width: 100%;
+    max-width: 320px;
+    height: 400px;
+  }
+
+  .stats-container {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 25px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 400px) {
+  .approach-content h2 {
+    font-size: 25px;
+  }
+
+  .approach-image {
+    max-width: 270px;
+    height: 340px;
+  }
+}
+
+
+.about-section {
+  width: 100%;
+  background: #f7f4e5;
+  padding: 45px 20px;
+  box-sizing: border-box;
+  border-top: 3px solid #164d46;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+/* Image */
+.about-image {
+  width: 100%;
+  height: 680px;
+  overflow: hidden;
+  border-radius: 50% / 30%;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Content */
+.about-content {
+  width: 100%;
+  color: #08465a;
+}
+
+.anniversary-logo {
+  margin-bottom: 25px;
+}
+
+.anniversary-logo img {
+  width: 105px;
+  height: auto;
+  object-fit: contain;
+}
+
+.section-subtitle {
+  color: #00bd79;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.about-content h1 {
+  font-size: 36px;
+  line-height: 1.28;
+  font-weight: 400;
+  color: #075064;
+  margin: 0 0 12px;
+}
+
+.about-content p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #073c50;
+  margin-bottom: 14px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .about-container {
+    gap: 35px;
+  }
+
+  .about-image {
+    height: 550px;
+  }
+
+  .about-content h1 {
+    font-size: 30px;
+  }
+
+  .section-subtitle {
+    font-size: 18px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 35px 20px;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    max-width: 500px;
+  }
+
+  .about-image {
+    height: 480px;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .about-content {
+    text-align: left;
+  }
+
+  .anniversary-logo img {
+    width: 85px;
+  }
+
+  .about-content h1 {
+    font-size: 30px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .about-section {
+    padding: 25px 16px;
+  }
+
+  .about-image {
+    height: 390px;
+    max-width: 320px;
+  }
+
+  .about-content h1 {
+    font-size: 27px;
+    line-height: 1.3;
+  }
+
+  .section-subtitle {
+    font-size: 17px;
+  }
+
+  .about-content p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}

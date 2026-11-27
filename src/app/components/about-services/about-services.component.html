@@ -1,0 +1,27 @@
+
+<section class="services-section">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="sub-heading">Quality service</span>
+      <h2>What Makes Homoeodynamics Different?</h2>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card" *ngFor="let service of services">
+
+        <div class="icon-wrapper">
+          <span>{{ service.icon }}</span>
+        </div>
+
+        <h3>{{ service.title }}</h3>
+
+        <p>{{ service.description }}</p>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,149 @@
+
+.services-section {
+  background: #dceefd;
+  padding: 42px 20px 50px;
+  min-height: 100vh;
+
+  .container {
+    max-width: 1035px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
+
+.section-heading {
+  margin-bottom: 44px;
+
+  .sub-heading {
+    display: block;
+    color: #00bd76;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 0.3px;
+  }
+
+  h2 {
+    color: #174c50;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 0;
+  }
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px 12px;
+}
+
+.service-card {
+  background: #305c59;
+  border-radius: 17px;
+  padding: 25px 25px 23px;
+  min-height: 292px;
+  color: #fff;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+
+  &:hover {
+    background: #1a885e;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  }
+
+  .icon-wrapper {
+    width: 67px;
+    height: 67px;
+    border-radius: 50%;
+    background: #24514e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 11px;
+
+    span {
+      color: #fff;
+      font-size: 31px;
+      line-height: 1;
+    }
+  }
+
+  h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 17px;
+  }
+
+  p {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.62;
+    color: #fff;
+    margin: 0;
+  }
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .services-section {
+    padding: 35px 20px;
+  }
+
+  .section-heading h2 {
+    font-size: 29px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .service-card {
+    min-height: 270px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .services-section {
+    padding: 30px 15px;
+  }
+
+  .section-heading {
+    margin-bottom: 25px;
+
+    .sub-heading {
+      font-size: 17px;
+    }
+
+    h2 {
+      font-size: 25px;
+    }
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .service-card {
+    min-height: auto;
+    padding: 23px;
+
+    .icon-wrapper {
+      width: 60px;
+      height: 60px;
+    }
+
+    h3 {
+      font-size: 15px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+}
